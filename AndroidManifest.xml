@@ -15,7 +15,7 @@
   limitations under the License.
   -->
 
-<manifest
+<manifest xmlns:tools="http://schemas.android.com/tools"
     xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.android.deskclock">
 
@@ -44,11 +44,11 @@
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupOnly="true"
         android:appCategory="productivity"
-        android:icon="@mipmap/ic_launcher"
+        android:icon="@mipmap/hiru_ic_launcher"
         android:label="@string/app_label"
         android:requiredForAllUsers="true"
         android:supportsRtl="true"
-        android:theme="@style/Theme.DeskClock">
+        android:theme="@style/Theme.DeskClock" tools:replace="android:icon">
 
         <meta-data android:name="com.android.launcher3.LEVEL_PER_TICK_ICON_ROUND" android:resource="@mipmap/launcher_clock" />
         <meta-data android:name="com.android.launcher3.HOUR_LAYER_INDEX" android:value="0" />
